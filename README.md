@@ -1,6 +1,2 @@
 # JAVA
 
-
-
-
-fgjh
